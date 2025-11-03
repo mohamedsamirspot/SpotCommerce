@@ -1,7 +1,4 @@
 # SpotCommerce
-SpotCommerceSpotCommerce
-Sep 2022 - Nov 2022Sep 2022 - Nov 2022
-Show project
 E-Commerce (My Training Project)
 - Tools Used (Asp.Net Core MVC, ASP.NET Core Identity, Microsoft SQL Server, Html, Css, Javascript, Bootstrap, Jquery, Ajax)
 Simulate everything that can happen within an e-commerce app
